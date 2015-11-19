@@ -39,6 +39,8 @@ KVSでは、点オブジェクトは以下のような情報から構成され�
 
 KVSでは、点オブジェクトはkvs::!PointObjectクラスとして実装されています。以下では、kvs::!PointObjectクラスの主なメソッドについて説明します。
 
+---
+
 ```cpp
 const kvs::ValueArray<kvs::Real32>& coords()
 ```
@@ -47,7 +49,8 @@ const kvs::ValueArray<kvs::Real32>& coords()
 
 **戻り値**<br>
 32ビット実数型の座標値の配列クラス
-<br><br>
+
+---
 
 ```cpp
 const kvs::ValueArray<kvs::UInt8>& colors()
@@ -57,7 +60,8 @@ const kvs::ValueArray<kvs::UInt8>& colors()
 
 **戻り値**<br>
 8ビット符号なし整数型のカラー値の配列クラス
-<br><br>
+
+---
 
 ```cpp
 const kvs::ValueArray<kvs::Real32>& normals()
@@ -67,7 +71,8 @@ const kvs::ValueArray<kvs::Real32>& normals()
 
 **戻り値**<br>
 32ビット実数型の法線ベクトルの配列クラス
-<br><br>
+
+---
 
 ```cpp
 const kvs::ValueArray<kvs::Real32>& sizes()
@@ -77,7 +82,8 @@ const kvs::ValueArray<kvs::Real32>& sizes()
 
 **戻り値**<br>
 32ビット実数型の点の大きさの配列クラス
-<br><br>
+
+---
 
 ```cpp
 size_t numberOfVertices()
@@ -87,7 +93,8 @@ size_t numberOfVertices()
 
 **戻り値**<br>
 点の数
-<br><br>
+
+---
 
 ```cpp
 size_t numberOfColors()
@@ -97,7 +104,8 @@ size_t numberOfColors()
 
 **戻り値**<br>
 カラー値の数。１の場合、すべての点が同一色であることを示す。
-<br><br>
+
+---
 
 ```cpp
 size_t numberOfNormals()
@@ -107,7 +115,8 @@ size_t numberOfNormals()
 
 **戻り値**<br>
 法線ベクトルの数
-<br><br>
+
+---
 
 ```cpp
 size_t numberOfSizes()
@@ -117,7 +126,8 @@ size_t numberOfSizes()
 
 **戻り値**<br>
 サイズ値の数。１の場合、すべての点が同一サイズであることを示す。
-<br><br>
+
+---
 
 ```cpp
 const kvs::Vector3f coord( const size_t index ) const
@@ -130,7 +140,8 @@ index　点のインデックス番号。
 
 **戻り値**<br>
 指定されたインデックス番号の点の座標値（3次元ベクトルクラス）
-<br><br>
+
+---
 
 ```cpp
 const kvs::RGBColor color( const size_t index ) count
@@ -143,7 +154,8 @@ index　点のインデックス番号。
 
 **戻り値**<br>
 指定されたインデックス番号の点のカラー値（RGBカラークラス）
-<br><br>
+
+---
 
 ```cpp
 const kvs::Vector3f normal( const size_t index ) const
@@ -156,7 +168,8 @@ index　点のインデックス番号。
 
 **戻り値**<br>
 指定されたインデックス番号の点の法線ベクトル（3次元ベクトルクラス）
-<br><br>
+
+---
 
 ```cpp
 kvs::Real32 size( const size_t index ) const
@@ -169,7 +182,8 @@ index　点のインデックス番号。
 
 **戻り値**<br>
 指定されたインデックス番号の点のサイズ
-<br><br>
+
+---
 
 ```cpp
 void setCoords( const kvs::ValueArray<kvs::Real32>& coords )
@@ -179,7 +193,8 @@ void setCoords( const kvs::ValueArray<kvs::Real32>& coords )
 
 **引数**<br>
 coords　座標値の配列。指定する配列の型は32ビット実数型である。
-<br><br>
+
+---
 
 ```cpp
 void setColors( const kvs::ValueArray<kvs::UInt8>& colors )
@@ -189,7 +204,8 @@ void setColors( const kvs::ValueArray<kvs::UInt8>& colors )
 
 **引数**<br>
 colors　カラー値の配列。指定する配列の型は8ビット符号なし整数型である。
-<br><br>
+
+---
 
 ```cpp
 void setNormals( const kvs::ValueArray<kvs::Real32>& normals )
@@ -199,7 +215,8 @@ void setNormals( const kvs::ValueArray<kvs::Real32>& normals )
 
 **引数**<br>
 normals　法線ベクトルの配列。指定する配列の型は32ビット実数型である。
-<br><br>
+
+---
 
 ```cpp
 void setSizes( const kvs::ValueArray<kvs::Real32>& sizes )
@@ -209,7 +226,8 @@ void setSizes( const kvs::ValueArray<kvs::Real32>& sizes )
 
 **引数**<br>
 sizes　サイズ値の配列。指定する配列の型は32ビット実数型である。
-<br><br>
+
+---
 
 ###3.1.3 作成例
 
