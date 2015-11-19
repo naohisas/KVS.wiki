@@ -1303,14 +1303,14 @@ kvs::UInt8 ValueArray[ dimx * dimy * dimz * veclen ] = {
 kvs::StructuredVolumeObject* CreateStructuredVolumeObject()
 {
     // KVSの動的型配列クラス（kvs::AnyValueArray）にセットする。
-    kvs::AnyValueArray values( ValueArray, sizeof( ValueArray ) );
+    kvs::ValueArray<kvs::UInt8> values( ValueArray, sizeof( ValueArray ) );
 
     // 構造格子型ボリュームオブジェクトを生成する。
     kvs::StructuredVolumeObject* object = new kvs::StructuredVolumeObject();
     object->setGridType( kvs::StructuredVolumeObject::Uniform );
     object->setVeclen( veclen );
     object->setResolution( kvs::Vector3ui( dimx, dimy, dimz ) );
-    object->setValues( values );
+    object->setValues( kvs::AnyValueArray( values ) );
 
     return object;
 }
