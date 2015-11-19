@@ -1116,7 +1116,7 @@ KVSでは、構造格子型ボリュームオブジェクトは以下のよう�
 <dt>数値データ</dt>
 <dd>節点上に定義される物理量を表します。節点番号順に並べられ、（節点数）×（ベクトル長）の１次元配列として定義します。</dd>
 
-##3.4.2 kvs::!StructuredVolumeObjectクラス
+##3.4.2 kvs::StructuredVolumeObjectクラス
 
 KVSでは、構造格子型ボリュームオブジェクトはkvs::StructuredVolumeObjectクラスとして実装されています。以下では、kvs::StructuredVolumeObjectクラスの主なメソッドについて説明します。
 
@@ -1140,7 +1140,7 @@ const kvs::AnyValueArray& values() const
 数値データの配列を返す。
 
 **戻り値**<br>
-動的型（kvs::!AnyValue型）の数値データの配列クラス
+動的型（kvs::AnyValue型）の数値データの配列クラス
 
 ---
 
@@ -1185,10 +1185,10 @@ GridType gridType() const
 
 **戻り値**<br>
 以下のいずれかの値を返す。
- * kvs::!StructuredVolumeObject::Uniform ... 均一格子
- * kvs::!StructuredVolumeObject::Rectilinear ... 直交格子
- * kvs::!StructuredVolumeObject::Curvilinear ... 湾曲格子
- * kvs::!StructuredVolumeObject::!UnknownGridType ... その他
+ * kvs::StructuredVolumeObject::Uniform ... 均一格子
+ * kvs::StructuredVolumeObject::Rectilinear ... 直交格子
+ * kvs::StructuredVolumeObject::Curvilinear ... 湾曲格子
+ * kvs::StructuredVolumeObject::UnknownGridType ... その他
 
 ---
 
@@ -1256,10 +1256,10 @@ void setGridType( const GridType grid_type )
 
 **引数**<br>
 grid_type　格子の種類。以下のいずれかの値を指定する。
- * kvs::!StructuredVolumeObject::Uniform ... 均一格子
- * kvs::!StructuredVolumeObject::Rectilinear ... 直交格子
- * kvs::!StructuredVolumeObject::Curvilinear ... 湾曲格子
- * kvs::!StructuredVolumeObject::!UnknownGridType ... その他
+ * kvs::StructuredVolumeObject::Uniform ... 均一格子
+ * kvs::StructuredVolumeObject::Rectilinear ... 直交格子
+ * kvs::StructuredVolumeObject::Curvilinear ... 湾曲格子
+ * kvs::StructuredVolumeObject::UnknownGridType ... その他
 
 **戻り値**<br>
 なし
