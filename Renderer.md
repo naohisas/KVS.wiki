@@ -11,4 +11,4 @@ KVSでは、オブジェクトの種類に応じて適切に描画方法を指�
 + [点レンダラー](Point Renderer)
 + [線分レンダラー](Line Renderer)
 + [ポリゴンレンダラー](Polygon Renderer)
-+ [ボリュームレンダラー](Ray Casting Renderer)
++ [ボリュームレンダラー](Volume Renderer)
