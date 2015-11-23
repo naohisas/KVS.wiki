@@ -1,1 +1,124 @@
-##4.1 ポイントレンダラー
+##4.1 点レンダラー
+
+点レンダラーは、点オブジェクトを描画するためのレンダラーです。点オブジェクトに格納されている座標データや色データなどの情報をもとにして、OpenGLのGL_POINTSを使って点を描画します。点のサイズを指定した場合には、指定するサイズ（単位はピクセル）の点が正方形として描画されます。
+
+###4.1.1 レンダリング機能
+
+KVSでは、点レンダラーは以下のようのような機能を持っています。
+
+<dl>
+<dt>シェーディング</dt>
+<dd>点に設定される法線ベクトルをもとに、光源位置を考慮して陰影処理（シェーディング処理）を行うことで、明暗のコントラストが付き立体感の高い描画が可能です。</dd>
+<dt>アンチエイリアシング</dt>
+<dd>描画される点の輪郭を滑らかに描画することで、ジャギー（jaggy）の発生を軽減し高品位な描画を行うことが可能です。</dd>
+<dt>両面ライティング</dt>
+<dd>照明効果を有効にしている際、通常、点は法線ベクトルと正対する向き（表面）にシェーディング処理が行われますが、その反対側の面（裏面）には処理が行われません。両面ライティングを行うことで、裏面に対してもシェーディング処理が実行されます。</dd>
+</dl>
+
+###4.1.2 kvs::PointRendererクラス
+
+KVSでは、点レンダラーはkvs::PointRendererクラスとして実装されています。以下では、kvs::PointRendererクラスの主なメソッドについて説明します。
+
+---
+
+```cpp
+void enableShading()
+```
+**機能**<br>
+シェーディング処理を有効にする。
+
+**戻り値**<br>
+なし 
+
+---
+
+```cpp
+void disableShading()
+```
+**機能**<br>
+シェーディング処理を無効にする。
+
+**戻り値**<br>
+なし 
+
+---
+
+```cpp
+void enableAntiAliasing( const bool multisample = false )
+```
+**機能**<br>
+アンチエイリアシング処理を有効にする。
+
+**引数**<br>
+multisample　マルチサンプリングのオン・オフ。指定しない場合オフ。
+
+**戻り値**<br>
+なし 
+
+---
+
+```cpp
+void disableAntiAliasing()
+```
+**機能**<br>
+アンチエイリアシング処理を無効にする。
+
+**戻り値**<br>
+なし 
+
+---
+
+```cpp
+void enableTwoSideLighting()
+```
+**機能**<br>
+両面ライティング処理を有効にする。
+
+**戻り値**<br>
+なし 
+
+---
+
+```cpp
+void disableTwoSideLighting()
+```
+**機能**<br>
+両面ライティング処理を無効にする。
+
+**戻り値**<br>
+なし 
+
+---
+
+###4.1.3 サンプルプログラム
+
+点オブジェクトのサンプルプログラムで示したCreatePointObject関数を利用してオブジェクトを作成し、それを描画するサンプルコードを以下に示します。
+
+```cpp
+#include <kvs/glut/Application>
+#include <kvs/glut/Screen>
+#include <kvs/PointObject>
+#include <kvs/PointRenderer>
+
+// メイン関数
+int main( int argc, char** argv )
+{
+    kvs::glut:::Application app( argc, argv );
+
+    // 点オブジェクトの生成
+    kvs::PointObject* object = CreatePointObject();
+
+    // 点レンダラーの生成
+    kvs::PointRenderer* renderer = new kvs::PointRenderer();
+    renderer->disableShading();
+    renderer->enableAntiAliasing();
+    renderer->enableTwoSideLighting();
+
+    kvs::glut::Screen screen( &app );
+    screen.setTitle( “Create Point Renderer” );
+    screen.registerObject( object, renderer );
+    screen.show();
+
+    return app.run();
+}
+```
