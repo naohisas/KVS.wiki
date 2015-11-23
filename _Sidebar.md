@@ -28,6 +28,5 @@
  + [モジュール](Pipeline Module)
  + [パイプライン構造](Pipeline Structure)
 1. [ファイルフォーマット](File Format)
- + [KVSMLフォーマット](KVSML Format)
 1. コマンドラインプログラム
 1. コーディング規約
