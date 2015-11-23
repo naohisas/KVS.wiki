@@ -19,7 +19,7 @@
  + [点レンダラー](Point Renderer)
  + [線分レンダラー](Line Renderer)
  + [ポリゴンレンダラー](Polygon Renderer)
- + [ボリュームレンダラー](Ray Casting Renderer)
+ + [ボリュームレンダラー](Volume Renderer)
 1. ビューワー
 1. 可視化パイプライン
 1. ファイルフォーマット
