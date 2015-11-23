@@ -21,7 +21,7 @@ KVS (Kyoto Visualization System) は、数値計算結果データや医用デ�
  + [点レンダラー](Point Renderer)
  + [線分レンダラー](Line Renderer)
  + [ポリゴンレンダラー](Polygon Renderer)
- + [ボリュームレンダラー](Ray Casting Renderer)
+ + [ボリュームレンダラー](Volume Renderer)
 1. ビューワ
 1. 可視化パイプライン
 1. ファイルフォーマット
