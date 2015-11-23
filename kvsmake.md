@@ -53,7 +53,7 @@ INSTALL_DIR := c:\home\usrname\local\bin
 
 ###8.1.3 使用例
 
-プロジェクト名をカレントディレクトリ名としてコンパイルする。
++ プロジェクト名をカレントディレクトリ名としてコンパイルする。
 
 ```
 % kvsmake -G
@@ -61,7 +61,7 @@ INSTALL_DIR := c:\home\usrname\local\bin
 ※例えば、カレントディレクトリが「Test」の場合、「Test」という名前（Windows環境では拡張子「exe」が付く）の実行ファイルが生成される。
 ```
 
-プロジェクト名を指定し、コンパイルする。
++ プロジェクト名を指定し、コンパイルする。
 
 ```
 % kvsmake -g <プロジェクト名>
@@ -69,7 +69,7 @@ INSTALL_DIR := c:\home\usrname\local\bin
 ※例えば、プロジェクト名を「Test」と指定すると、「Test」という名前の実行ファイル（Windows環境では拡張子「exe」が付く）が生成される。
 ```
 
-ライブラリファイルを生成する。
++ ライブラリファイルを生成する。
 
 ```
 % kvsmake -G　　または　　kvsmake -g <実行ファイル名>
@@ -77,12 +77,16 @@ INSTALL_DIR := c:\home\usrname\local\bin
 ※例えば、プロジェクト名が「Test」の場合、「libTest.a」という名前のライブラリファイル（Windows環境では拡張子は「lib」となる）が生成される。
 ```
 
-Microsoft Visual C/C++向けのプロジェクトファイルを生成する。
++ Microsoft Visual C/C++向けのプロジェクトファイルを生成する。
 
 ```
 % kvsmake -vcproj <プロジェクト名>
 ※生成される「<プロジェクト名>.xxx」をダブルクリックしIDEを起動する。
-Nokia社 Qt向けプロジェクトファイルを生成する。
+```
+
++ Nokia社 Qt向けプロジェクトファイルを生成する。
+
+```
 % kvsmake -qtproj <プロジェクト名>
 % qmake
 ※「<プロジェクト名>.pro」が生成されるので、qmakeコマンドを利用してコンパイルする。
