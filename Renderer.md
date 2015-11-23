@@ -8,7 +8,7 @@ KVSでは、オブジェクトの種類に応じて適切に描画方法を指�
 
 ここでは、KVSで実装されている代表的なレンダラーとその利用方法について説明します。
 
-+ [点レンダラー（Point Renderer）](Point Renderer)
-+ [線分レンダラー（Line Renderer）](Line Renderer)
-+ [ポリゴンレンダラー（Polygon Renderer）](Polygon Renderer)
-+ [ボリュームレンダラー（Ray casting Renderer）](Ray Casting Renderer)
++ [点レンダラー](Point Renderer)
++ [線分レンダラー](Line Renderer)
++ [ポリゴンレンダラー](Polygon Renderer)
++ [ボリュームレンダラー](Ray Casting Renderer)
