@@ -10,8 +10,8 @@ KVSでは、描画の対象となるデータはオブジェクト（object）�
 
 ここでは、KVSで実装されている各オブジェクトのデータ構造とその取り扱い方について説明します。
 
-+ [点オブジェクト](Point Object)
-+ [線分オブジェクト](Line Object)
-+ [ポリゴンオブジェクト](Polygon Object)
-+ [構造格子型ボリュームオブジェクト](Structured Volume Object)
-+ [非構造格子型ボリュームオブジェクト](Unstructured Volume Object)
++ [点オブジェクト](PointObject)
++ [線分オブジェクト](LineObject)
++ [ポリゴンオブジェクト](PolygonObject)
++ [構造格子型ボリュームオブジェクト](StructuredVolumeObject)
++ [非構造格子型ボリュームオブジェクト](UnstructuredVolumeObject)
