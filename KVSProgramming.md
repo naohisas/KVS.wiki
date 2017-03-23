@@ -2,6 +2,6 @@
 
 KVSの導入が完了すると、それを利用して可視化プログラムを作成することができます。ここでは、簡単なプログラムを作成しながら、KVSに実装されているクラスの利用方法、および、プログラムの実行方法などについて概要を説明します。KVSを使った可視化プログラムの構造の詳細は次章以降で説明します。
 
-+ [プログラムの作成と実行](Coding and Build)
-+ [データの描画](Data Drawing)
-+ [OpenGLの利用](OpenGL Programming)
++ [プログラムの作成と実行](CodingAndBuild)
++ [データの描画](DataDrawing)
++ [OpenGLの利用](OpenGLProgramming)
