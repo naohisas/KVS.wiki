@@ -3,6 +3,6 @@ KVSは、Windows、Linux、Mac OS X上で動作する可視化ライブラリで
 
 + [準備](Setup)
 + [設定](Configuration)
-+ [サポートライブラリ](Support Library)
-+ [インストール](Compile and Install)
-+ [動作確認](Installation Check)
++ [サポートライブラリ](SupportLibrary)
++ [インストール](CompileAndInstall)
++ [動作確認](InstallationCheck)
