@@ -5,9 +5,9 @@ KVSのコンパイルには、C++コンパイラが必要です。Windowsの場�
 
 * **コンパイラのインストール**
 
-Windowsの場合は、Microsoft Visual Studioを利用します。無料版のVisual Studio Communityエディションを利用することが可能ですので、以下からインストーラをダウンロードし、指示に従いインストールしてください。
+Windowsの場合は、Microsoft Visual Studioを利用します。無料版のVisual Studio Communityエディションを利用することが可能ですので、以下からインストーラをダウンロードし、実行してください。ワークロードで「C++によるデスクトップ開発」を選択してください。必要に応じてそのほかの機能もインストールしてください。
 
-[Visual Studio Express](https://www.visualstudio.com/ja/downloads/?rr=https%3A%2F%2Fwww.microsoft.com%2Fja-jp%2Fdev%2Fproducts%2Fcommunity.aspx)
+[Visual Studio Community](https://www.visualstudio.com/ja/downloads/?rr=https%3A%2F%2Fwww.microsoft.com%2Fja-jp%2Fdev%2Fproducts%2Fcommunity.aspx)
 
 * **GLUTのインストール**
 
