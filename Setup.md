@@ -27,7 +27,7 @@ GLUTは以下のサイトからバイナリをダウンロードすることが�
 
 * **GLEWのインストール**
 
-GLEWは以下のサイトからバイナリをダウンロードすることができます。KVS2.0からGLEWが必須となりましたので事前にインストールしておいてください。
+GLEWは以下のサイトからバイナリをダウンロードすることができます。
 
 [GLEW: The OpenGL Extension Wrangler Library](http://glew.sourceforge.net/)
 
