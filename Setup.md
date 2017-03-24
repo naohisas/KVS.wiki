@@ -1,15 +1,13 @@
 ## 1.1 準備
 KVSのコンパイルには、C++コンパイラが必要です。Windowsの場合は、Microsoft Visual C++を利用します。また、Linux/Mac OS Xの場合は、gcc (g++) およびmakeを利用します。その他にも、C++コンパイラはいくつか存在しますが、ここでは上記の２つのコンパイラの利用を想定して説明します。また、KVSを利用して可視化アプリケーションを開発する場合、可視化結果をウィンドウに表示するためにGLUTが必要となります。また、KVSではGPUの高速化機能を利用するためにGLEWを利用しています。特に、制限などがない場合、この２つのライブラリを事前にインストールしておいてください。
 
- - KVS2.0からGLEWは必須となりました。
-
 ### 1.1.1 Windows環境
 
 * **コンパイラのインストール**
 
-Windowsの場合は、Microsoft Visual C++を利用します。無料版のMicrosoft Visual C++ Express (Visual Studio Express for Desktop)を利用することが可能ですので、以下からインストーラをダウンロードし、指示に従いインストールしてください。
+Windowsの場合は、Microsoft Visual Studioを利用します。無料版のVisual Studio Communityエディションを利用することが可能ですので、以下からインストーラをダウンロードし、指示に従いインストールしてください。
 
-[Visual Studio Express](https://www.visualstudio.com/ja-jp/products/visual-studio-express-vs.aspx)
+[Visual Studio Express](https://www.visualstudio.com/ja/downloads/?rr=https%3A%2F%2Fwww.microsoft.com%2Fja-jp%2Fdev%2Fproducts%2Fcommunity.aspx)
 
 * **GLUTのインストール**
 
