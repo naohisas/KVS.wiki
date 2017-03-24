@@ -84,14 +84,20 @@ Mac OS Xでは、GLUTは既にインストールされていますので、あ�
 
 * **GLEWのインストール**
 
-GLEWは、MacPortsというパッケージ管理ソフトウェアを利用して、インストールすることができます。先に示したGLEWのサイトからソースコードをダウンロードしコンパイルすることも可能ですが、ここではMacPortsを利用したインストール方法について説明します。
+GLEWは、Homebrewというパッケージ管理ソフトウェアを利用して、インストールすることができます。先に示したGLEWのサイトからソースコードをダウンロードしコンパイルすることも可能ですが、ここではHomebrewを利用したインストール方法について説明します。
 
-まず、以下からOSのバージョンにあったMacPortsのパッケージ（pkgファイル）をダウンロードし、インストールしてください。
-
-[The MacPorts Project](http://www.macports.org/)
-
-MacPortsをインストール後、ターミナル（「アプリケーション」→「ユーティリティ」→「ターミナル.app」）を開き、以下のようにしてGLEWをインストールすることができます。
+まず、ターミナル（「アプリケーション」→「ユーティリティ」→「ターミナル.app」）を開き、以下のようにしてHomebrewをインストールしてください。
 
 ```
-> sudo port install glew
+> /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+Homebrewの詳細については、以下のサイトを参考にしてください。
+
+[Homebrew](https://brew.sh/index_ja.html)
+
+Homebrewをインストール後、ターミナルから、以下のようにしてGLEWをインストールすることができます。
+
+```
+> brew install glew
 ```
