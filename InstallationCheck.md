@@ -15,10 +15,16 @@ kvscheckのその他の用法については、[こちら](kvscheck)のページ
 
 ### 1.5.2 テストデータの表示
 
-kvsviewコマンドを利用してテストデータを表示します。テストデータはここからダウンロードしてください。たとえば、ターミナル上で、以下のように入力すると、ロブスターデータの等値面表示ができます。
+kvsviewコマンドを利用してテストデータを表示します。KVS向けテストデータはGitHub（[KVS.data](https://github.com/naohisas/KVS.data)）からダウンロードまたはクローンすることができます。例えば、以下のようにしてターミナルからクローンすることができます。
 
 ```
-> cd KVSData
+> git clone https://github.com/naohisas/KVS.data.git
+```
+
+テストデータをダウンロード後、ターミナル上で、以下のように入力すると、ロブスターデータの等値面表示ができます。
+
+```
+> cd KVS.data
 > kvsview -Isosurface lobster.ld
 ```
 
