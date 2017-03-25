@@ -8,25 +8,29 @@ KVSではいくつかの外部ライブラリをサポートしています。�
 
 |ライブラリ名|フラグ名|説明|
 |:--|:--|:--|
-|CUDA|KVS_SUPPORT_CUDA|NVIDIA社が提供するGPU向け開発環境|
-|GLEW|KVS_SUPPORT_GLEW|OpenGLの拡張機能を容易に利用するためのライブラリ※KVS2.0から必須となりました|
-|GLUT|KVS_SUPPORT_GLUT|ウィンドウの制御などをOSに依存せず行うためのOpenGL準拠のライブラリ|
-|OpenCV|KVS_SUPPORT_OPENCV|インテル社が開発したコンピュータビジョン向けライブラリ※KVS2.0から非対応となりました|
-|Qt|KVS_SUPPORT_QT|ノキア社が開発するOSに依存しないUI開発ライブラリ|
-|SAGE|KVS_SUPPORT_SAGE|イリノイ大学（EVL）が開発するタイルドディスプレイ向けライブラリ※KVS2.0から非対応となりました|
-|OpenCABIN|KVS_SUPPORT_OPENCABIN|東京大学が開発した没入型表示装置およびタイルドディスプレイ向けライブラリ※KVS2.0から非対応となりました|
+|OpenGL|KVS_ENABLE_OPENGL|OpenGLを有効化するフラグ|
+|OSMesa|KVS_ENABLE_OSMESA|OSMesa（OpenGLのソフトウェア実装）を有効化するフラグ|
+|GLU|KVS_ENABLE_GLU|GLU（OpenGL Utility Library）を有効化するフラグ|
+|GLEW|KVS_ENABLE_GLEW|GLEW（OpenGL Extension Wrangler Library）を有効化するフラグ|
+|CUDA|KVS_SUPPORT_CUDA|CUDAサポートクラスを追加するフラグ|
+|GLUT|KVS_SUPPORT_GLUT|GLUTサポートクラスを追加するフラグ|
+|OpenCV|KVS_SUPPORT_OPENCV|OpenCVサポートクラスを追加するフラグ|
+|Qt|KVS_SUPPORT_QT|Qtサポートクラスを追加するフラグ|
 
 ### 1.3.2 設定例
 
-GLUTおよびGLEWを事前にインストールしている場合のkvs.confの設定例を以下に示します。KVS_SUPPORT_GLUTは初期状態で1となっていますので、KVS_SUPPORT_GLEWを1にしてください。GPUが搭載されていない環境やOpenGL拡張機能を利用しない場合などはKVS_SUPPORT_GLEWは0にしてください。
+GLUTおよびGLEWを事前にインストールしている場合のkvs.confの設定例を以下に示します。KVS_SUPPORT_GLUTおよびKVS_ENABLE_GLEWが1となっていることを確認してください。また、これらの他にOpenGLを利用するので、KVS_ENABLE_OPENGLおよびKVS_ENABLE_GLUも1となっていることを確認してください。KVS_ENABLE_GLUについては0（無効）になっていてもKVSをコンパイルすることは可能ですが、ユーザプログラム内でGLU関数を使っている場合は、1（有効）にしてください。KVS_ENABLE_OPENGLを0（無効）にした場合は、KVS_ENABLE_GLU, KVS_ENABLE_GLEW, KVS_SUPPORT_GLUTは、内部で自動的に無効化されます。
 
 ```
-KVS_SUPPORT_CAVE      = 0    ※廃止
+KVS_ENABLE_OPENGL     = 1 ※1になっていることを確認
+KVS_ENABLE_OSMESA     = 0
+KVS_ENABLE_GLU        = 1 ※1になっていることを確認
+KVS_ENABLE_GLEW       = 1 ※1になっていることを確認
+KVS_ENABLE_OPENMP     = 0
+KVS_ENABLE_DEPRECATED = 0
+
 KVS_SUPPORT_CUDA      = 0
-KVS_SUPPORT_GLEW      = 1    ※KVS2.0から必須となったため廃止
-KVS_SUPPORT_GLUT      = 1
+KVS_SUPPORT_GLUT      = 1 ※1になっていることを確認
 KVS_SUPPORT_OPENCV    = 0
 KVS_SUPPORT_QT        = 0
-KVS_SUPPORT_SAGE      = 0    ※KVS2.0から非対応となったため廃止
-KVS_SUPPORT_OPENCABIN = 0    ※KVS2.0から非対応となったため廃止
 ```
