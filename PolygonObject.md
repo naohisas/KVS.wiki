@@ -30,7 +30,7 @@ KVSでは、ポリゴンオブジェクトは以下のような情報から構�
 
 ### 3.3.2 kvs::PolygonObjectクラス
 
-KVSでは、ポリゴンオブジェクトはkvs::PolygonObjectクラスとして実装されています。以下では、kvs::PolygonObjectクラスの主なメソッドについて説明します。
+KVSでは、ポリゴンオブジェクトは```kvs::PolygonObject```クラスとして実装されています。以下では、```kvs::PolygonObject```クラスの主なメソッドについて説明します。
 
 ---
 
