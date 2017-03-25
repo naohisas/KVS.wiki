@@ -54,16 +54,4 @@ export KVS_GLEW_DIR=/usr/local
 > source ~/.bashrc
 ```
 
-現在開いているターミナルに対して、一時的にパスを設定したい場合やパスを変更したい場合には、そのターミナル上で以下のコマンドを実行してください。
-
-```
-> export KVS_DIR=/usr/local/kvs
-> export PATH=$KVS_DIR/bin:$PATH
-```
-
-KVS_GLUT_DIRおよびKVS_GLEW_DIRについても同様に設定するこができます。
-
-```
-> export KVS_GLUT_DIR=/usr/local/glut
-> export KVS_GLEW_DIR=/usr/local/glew
-```
+現在開いているターミナルに対して、一時的にパスを設定したい場合やパスを変更したい場合には、そのターミナル上でexportコマンドを実行してください。
