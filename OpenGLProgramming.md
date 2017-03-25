@@ -1,6 +1,6 @@
 ## 2.3 OpenGLの利用
 
-KVSでは、データを描画するためにOpenGLを利用しています。前節で説明したポリゴンデータを描画するkvs::PolygonRendererも内部でOpenGL関数を利用して実装しています。ここでは、利用者が独自にOpenGL関数を利用して三角形を描画する方法について説明します。
+KVSでは、データを描画するためにOpenGLを利用しています。前節で説明したポリゴンデータを描画する```kvs::PolygonRenderer```も内部でOpenGL関数を利用して実装しています。ここでは、利用者が独自にOpenGL関数を利用して三角形を描画する方法について説明します。
 
 ### 2.3.1 スクリーンの作成
 
@@ -29,13 +29,13 @@ int main( int argc, char** argv )
 #include <kvs/OpenGL>
 ```
 
-次に、描画イベントを作成します。KVSでは、描画イベントを作成するために、kvs::PaintEventListenerクラスを利用します。以下のようにヘッダファールをインクルードしてください。
+次に、描画イベントを作成します。KVSでは、描画イベントを作成するために、```kvs::PaintEventListener```クラスを利用します。以下のようにヘッダファールをインクルードしてください。
 
 ```cpp
 #include <kvs/PaintEventListener>
 ```
 
-描画イベントを定義するためには、kvs::PaintEventListenerクラスを継承した独自クラスを作成します。そして、そのクラス内部で、updateメソッドを実装します。このメソッドは、kvs::PaintEventListenerクラス内で仮想関数として定義されています。ここでは、以下のように、三角形を描画するための独自クラスPaintEventを定義します。
+描画イベントを定義するためには、```kvs::PaintEventListener```クラスを継承した独自クラスを作成します。そして、そのクラス内部で、```update```メソッドを実装します。このメソッドは、```kvs::PaintEventListener```クラス内で仮想関数として定義されています。ここでは、以下のように、三角形を描画するための独自クラス```PaintEvent```を定義します。
 
 ```cpp
 class PaintEvent : public kvs::PaintEventListener
@@ -53,7 +53,7 @@ public:
 + 座標値：v0 = (0, 3, 0), v1 = (3, -3, 0), v2 = (-3, -3, 0)
 + 色： c0 = (255, 0, 0), c1 = (0, 255, 0), c2 = (0, 0, 255)
 
-このように定義される三角形を、OpenGL関数を使ってupdateメソッド内に記述します。
+このように定義される三角形を、OpenGL関数を使って```update```メソッド内に記述します。
 
 ```cpp
 void PaintEvent::update()
