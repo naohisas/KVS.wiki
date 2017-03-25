@@ -17,7 +17,7 @@ KVSでは、点レンダラーは以下のようのような機能を持って�
 
 ### 4.1.2 kvs::PointRendererクラス
 
-KVSでは、点レンダラーはkvs::PointRendererクラスとして実装されています。以下では、kvs::PointRendererクラスの主なメソッドについて説明します。
+KVSでは、点レンダラーは```kvs::PointRenderer```クラスとして実装されています。以下では、```kvs::PointRenderer```クラスの主なメソッドについて説明します。
 
 ---
 
