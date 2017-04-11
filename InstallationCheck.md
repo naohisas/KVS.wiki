@@ -25,7 +25,7 @@ kvsviewコマンドを利用してテストデータを表示します。KVS向�
 
 ```
 > cd KVS.data
-> kvsview -Isosurface lobster.ld
+> kvsview -Isosurface lobster.fld
 ```
 
 kvsviewのその他の用法については、[こちら](kvsview)のページを参考にしてください。
