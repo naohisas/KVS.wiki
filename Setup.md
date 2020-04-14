@@ -19,11 +19,11 @@ GLUTは以下のサイトからバイナリをダウンロードすることが�
 
 |ファイル名|コピー先|
 |:--|:--|
-|glut32.dll|C:\Windows\System32<br>C:\Windows\SysWOW64 (Windows 7/8/8.1 64bit版の場合)|
-|glut32.lib|C:\Program Files\Microsoft SDKs\Windows\v7.0A\Lib|
-|glut.h|C:\Program Files\Microsoft SDKs\Windows\v7.0A\Include\gl|
+|glut32.dll|C:\Windows\System32<br>C:\Windows\SysWOW64 (Windows 7/8/8.1/10 64bit版の場合)|
+|glut32.lib|C:\Program Files\Microsoft SDKs\Windows\v7.0A\Lib (Visual Studio 2010 on Windows XP 32bitの場合)<br>C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Lib (Visual Studio 2010 on Windows 7 64bitの場合)<br>C:\Program Files (x86)\Windows Kits\8.0\Lib\win8\um\x86 (Visual Studio 2012 on Windows 7/8 64bitの場合)<br>C:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x86 (Visual Studio 2013 on Windows 7/8/8.1 64bitの場合)<br>C:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x86 (Visual Studio 2015 on Windows 7/8/8.1 64bitの場合)<br>C:\Program Files (x86)\Windows Kits\10\Lib\10.x.xxxxx.x\um\x86 (Visual Studio 2017 on Windows 10 64bitの場合)|
+|glut.h|C:\Program Files\Microsoft SDKs\Windows\v7.0A\Include\gl (Visual Studio 2010 on Windows XP 32bitの場合)<br>C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Include\gl (Visual Studio 2010 on Windows 7 64bitの場合)<br>C:\Program Files (x86)\Windows Kits\8.0\Include\um\gl (Visual Studio 2012 on Windows 7/8 64bitの場合)<br>C:\Program Files (x86)\Windows Kits\8.1\Include\um\gl (Visual Studio 2013 on Windows 7/8/8.1 64bitの場合)<br>C:\Program Files (x86)\Windows Kits\8.1\Include\um\gl (Visual Studio 2015 on Windows 7/8/8.1 64bitの場合)<br>C:\Program Files (x86)\Windows Kits\10\Include\10.x.xxxxx.x\um\gl (Visual Studio 2017 on Windows 10 64bitの場合)|
 
-※コピー先のパス内の「v7.0A」はインストールするコンパイラのバージョンによって数字が異なるかもしれません。上記は、Microsoft Visual C++ 2010 Expressをインストールした場合の例を示しています。
+※ファイルのコピー先は、Visual Studioのバージョンによって異なります。上に記述のない環境については、過去のバージョンのコピー先から類推して適切なフォルダにファイルをコピーしてください。
 
 * **GLEWのインストール**
 
@@ -35,9 +35,9 @@ GLEWは以下のサイトからバイナリをダウンロードすることが�
 
 |ファイル名|コピー先|
 |:--|:--|
-|glew32.dll|C:\Windows\System32<br>C:\Windows\SysWOW64 (Windows 7/8/8.1 64bit版の場合)|
-|glew32.lib, glew32s.lib|C:\Program Files\Microsoft SDKs\Windows\v7.0A\Lib|
-|glew.h, wglew.h|C:\Program Files\Microsoft SDKs\Windows\v7.0A\Include\gl|
+|glew32.dll|glut32.dllのコピー先と同じ|
+|glew32.lib, glew32s.lib|glut32.libのコピー先と同じ|
+|glew.h, wglew.h|glut.hのコピー先と同じ|
 
 ### 1.1.2 Linux環境
 
