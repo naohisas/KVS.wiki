@@ -73,10 +73,9 @@ GLEWもGLUTと同様に開発用パッケージをインストールしてくだ
 
 * **コンパイラのインストール**
 
-Mac OS Xの場合は、Xcodeをインストールするとgcc (g++) およびmakeコマンドがインストールされます。付属DVDもしくはMac Dev CenterからXcodeをダウンロードしインストールしてください。Mac OS X 10.7 Lion を利用している人は、App Storeからダウンロードおよびインストールができます。
+Mac OS Xの場合は、Xcodeをインストールするとgcc (g++) およびmakeコマンドがインストールされます。App StoreからXcodeをダウンロードしインストールしてください。
 
-[Mac Dev Center](http://developer.apple.com/devcenter/mac/index.action)<br>
-[App Store](http://click.linksynergy.com/fs-bin/click?id=i21s0ZPB3B8&subid=&offerid=94348.1&type=10&tmpid=3910&RD_PARM1=http%3A%2F%2Fitunes.apple.com%2Fjp%2Fapp%2Fxcode%2Fid448457090%3Fmt%3D12)
+[App Store](https://apps.apple.com/jp/app/xcode/id497799835?ls=1&mt=12)
 
 * **GLUTのインストール**
 
