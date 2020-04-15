@@ -11,8 +11,8 @@ KVSではいくつかの外部ライブラリをサポートしています。�
 |OpenGL|KVS_ENABLE_OPENGL|OpenGLを有効化するフラグ（デフォルト：有効）。OpenGLを使った描画機能を利用しない場合は、無効にしてKVSをコンパイルすることが可能。|
 |GLU|KVS_ENABLE_GLU|GLU（OpenGL Utility Library）を有効化するフラグ（デフォルト：有効）。GLU関数を利用しない場合は、無効にしても構わない。|
 |GLEW|KVS_ENABLE_GLEW|GLEW（OpenGL Extension Wrangler Library）を有効化するフラグ（デフォルト：無効）。Windows環境でOpenGL機能を利用する場合、有効化する必要がある。|
-|KVS_ENABLE_OPENMP|OpenMP機能を有効化するフラグ（デフォルト：無効）。有効化する場合、OpenMPをサポートするコンパイラを利用する必要がある。|
-|KVS_ENABLE_DEPRECATED|非推奨機能を有効化するフラグ（デフォルト：無効）。有効化すると、将来削除される可能性のある関数やクラスを一時的に有効にすることができる。|
+|OpenMP|KVS_ENABLE_OPENMP|OpenMP機能を有効化するフラグ（デフォルト：無効）。有効化する場合、OpenMPをサポートするコンパイラを利用する必要がある。|
+|(非推奨機能)|KVS_ENABLE_DEPRECATED|非推奨機能を有効化するフラグ（デフォルト：無効）。有効化すると、将来削除される可能性のある関数やクラスを一時的に有効にすることができる。|
 |CUDA|KVS_SUPPORT_CUDA|CUDAサポートクラスを追加するフラグ（デフォルト：無効）。有効にすると、CUDA APIを使ってGPU高速化機能を実装することが可能となる。|
 |GLUT|KVS_SUPPORT_GLUT|GLUTサポートクラスを追加するフラグ（デフォルト：有効）。|
 |OpenCV|KVS_SUPPORT_OPENCV|OpenCVサポートクラスを追加するフラグ（デフォルト：無効）。有効にすると、OpenCV APIを使って、コンピュータビジョン機能を実装することが可能となる。OpenCV4には未対応。|
