@@ -77,6 +77,12 @@ Mac OS Xの場合は、Xcodeをインストールするとgcc (g++) およびmak
 
 [App Store](https://apps.apple.com/jp/app/xcode/id497799835?ls=1&mt=12)
 
+Xcodeのインストールが完了したら、ターミナル（「アプリケーション」→「ユーティリティ」→「ターミナル.app」）を開き、以下のようにして、Command Line Tootlsをインストールしてください。
+
+```
+> xcode-select --install
+```
+
 * **GLUTのインストール**
 
 Mac OS Xでは、GLUTは既にインストールされていますので、あらためてインストールする必要はありません。
@@ -85,7 +91,7 @@ Mac OS Xでは、GLUTは既にインストールされていますので、あ�
 
 GLEWは、Homebrewというパッケージ管理ソフトウェアを利用して、インストールすることができます。先に示したGLEWのサイトからソースコードをダウンロードしコンパイルすることも可能ですが、ここではHomebrewを利用したインストール方法について説明します。
 
-まず、ターミナル（「アプリケーション」→「ユーティリティ」→「ターミナル.app」）を開き、以下のようにしてHomebrewをインストールしてください。
+まず、ターミナルを開き、以下のようにしてHomebrewをインストールしてください。
 
 ```
 > /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
