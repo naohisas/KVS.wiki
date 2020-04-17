@@ -27,7 +27,7 @@ Windows環境（Microsoft Visual C++）では、nmakeコマンドを利用して
 > nmake DEBUG=1
 ```
 
-また、オプション`rebuild`をつけると再コンパイル、オプション`clean`をつけるとコンパイル済みファイルの実行が可能です。
+また、オプション`rebuild`をつけると再コンパイル、オプション`clean`をつけるとコンパイル済みファイルの削除が可能です。
 
 ```
 > nmake rebuild    ※ 再コンパイル
