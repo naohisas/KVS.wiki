@@ -91,7 +91,7 @@ GLEWは、Homebrewというパッケージ管理ソフトウェアを利用し�
 まず、ターミナルを開き、以下のようにしてHomebrewをインストールしてください。
 
 ```
-> /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+> /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
 Homebrewの詳細については、以下のサイトを参考にしてください。
