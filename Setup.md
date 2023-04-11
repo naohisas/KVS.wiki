@@ -10,8 +10,13 @@ Windowsの場合は、Microsoft Visual Studioを利用します。無料版のVi
 
 Visual Studio 2019の場合は、Visual Studio Installerの「個別コンポーネント」から以下のコンポーネントをインストールしておいてください。
 * Windows 10 SDK
-* MSVC v142 - VS2019 C++ x64/x86 ビルドツール (v14.25)
+* MSVC v142 - VS2019 C++ x64/x86 ビルドツール
 * C++コア機能
+
+Visual Studio 2022の場合は、Visual Studio Installerの「C++によるデスクトップ開発」を選択し、インストールの詳細で以下のコンポーネントがチェックされていることを確認し（チェックされていなければチェックする）、それらをインストールしておいてください。
+* Windows 11 SDK
+* MSVC v143 - VS2022 C++ x64/x86 ビルドツール
+* C++コアデスクトップ機能
 
 #### GLUTのインストール
 GLUTは以下のサイトからバイナリをダウンロードすることができます。
@@ -23,8 +28,8 @@ GLUTは以下のサイトからバイナリをダウンロードすることが�
 |ファイル名|コピー先|
 |:--|:--|
 |glut32.dll|<ul><li>**Windows 32bitの場合**<br>C:\Windows\System32</li><li>**Windows 64bit版の場合**<br>C:\Windows\SysWOW64</li></ul>|
-|glut32.lib|<ul><li>**Visual Studio 2010 (Windows XP 32bit)の場合**<br>C:\Program Files\Microsoft SDKs\Windows\v7.0A\Lib</li><li>**Visual Studio 2010 (Windows 7 64bit)の場合**<br>C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Lib</li><li>**Visual Studio 2012 (Windows 7/8 64bit)の場合**<br>C:\Program Files (x86)\Windows Kits\8.0\Lib\win8\um\x86</li><li>**Visual Studio 2013 (Windows 7/8/8.1 64bit)の場合**<br>C:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x86</li><li>**Visual Studio 2015 (Windows 7/8/8.1 64bit)の場合**<br>C:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x86</li><li>**Visual Studio 2017/2019 (Windows 10 64bit)の場合**<br>C:\Program Files (x86)\Windows Kits\10\Lib\10.x.xxxxx.x\um\x86</li></ul>|
-|glut.h|<ul><li>**Visual Studio 2010 (Windows XP 32bit)の場合**<br>C:\Program Files\Microsoft SDKs\Windows\v7.0A\Include\gl</li><li>**Visual Studio 2010 (Windows 7 64bit)の場合**<br>C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Include\gl</li><li>**Visual Studio 2012 (Windows 7/8 64bit)の場合**<br>C:\Program Files (x86)\Windows Kits\8.0\Include\um\gl</li><li>**Visual Studio 2013 (Windows 7/8/8.1 64bitの場合)**<br>C:\Program Files (x86)\Windows Kits\8.1\Include\um\gl</li><li>**Visual Studio 2015 (Windows 7/8/8.1 64bit)の場合**<br>C:\Program Files (x86)\Windows Kits\8.1\Include\um\gl</li><li>**Visual Studio 2017/2019 (Windows 10 64bit)の場合**<br>C:\Program Files (x86)\Windows Kits\10\Include\10.x.xxxxx.x\um\gl</li></ul>|
+|glut32.lib|<ul><li>**Visual Studio 2010 (Windows XP 32bit)の場合**<br>C:\Program Files\Microsoft SDKs\Windows\v7.0A\Lib</li><li>**Visual Studio 2010 (Windows 7 64bit)の場合**<br>C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Lib</li><li>**Visual Studio 2012 (Windows 7/8 64bit)の場合**<br>C:\Program Files (x86)\Windows Kits\8.0\Lib\win8\um\x86</li><li>**Visual Studio 2013 (Windows 7/8/8.1 64bit)の場合**<br>C:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x86</li><li>**Visual Studio 2015 (Windows 7/8/8.1 64bit)の場合**<br>C:\Program Files (x86)\Windows Kits\8.1\Lib\winv6.3\um\x86</li><li>**Visual Studio 2017/2019/2022 (Windows 10/11 64bit)の場合**<br>C:\Program Files (x86)\Windows Kits\10\Lib\10.x.xxxxx.x\um\x86</li></ul>|
+|glut.h|<ul><li>**Visual Studio 2010 (Windows XP 32bit)の場合**<br>C:\Program Files\Microsoft SDKs\Windows\v7.0A\Include\gl</li><li>**Visual Studio 2010 (Windows 7 64bit)の場合**<br>C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Include\gl</li><li>**Visual Studio 2012 (Windows 7/8 64bit)の場合**<br>C:\Program Files (x86)\Windows Kits\8.0\Include\um\gl</li><li>**Visual Studio 2013 (Windows 7/8/8.1 64bitの場合)**<br>C:\Program Files (x86)\Windows Kits\8.1\Include\um\gl</li><li>**Visual Studio 2015 (Windows 7/8/8.1 64bit)の場合**<br>C:\Program Files (x86)\Windows Kits\8.1\Include\um\gl</li><li>**Visual Studio 2017/2019/2022 (Windows 10/11 64bit)の場合**<br>C:\Program Files (x86)\Windows Kits\10\Include\10.x.xxxxx.x\um\gl</li></ul>|
 
 ※ファイルのコピー先は、Visual Studioのバージョンによって異なります。上に記述のない環境については、過去のバージョンのコピー先から類推して適切なフォルダにファイルをコピーしてください。
 
@@ -34,7 +39,7 @@ GLEWは以下のサイトからバイナリをダウンロードすることが�
 
 [GLEW: The OpenGL Extension Wrangler Library](http://glew.sourceforge.net/)
 
-「Windows 32-bit」をクリックし、ZIPファイルをダウンロードしてください。Windows7を利用している場合でも、トラブルを避けるため、64bit版ではなく32bit版をインストールしてください。ファイル解凍後、GLUTと同様に、そこに含まれる以下のファイルを指定するフォルダにコピーしてください。
+「Windows 32-bit and 64-bit」をクリックし、ZIPファイルをダウンロードしてください。Windows7を利用している場合でも、トラブルを避けるため、64bit版ではなく32bit版（x64フォルダではなくwin32フォルダに入っているファイル）をインストールしてください。ファイル解凍後、GLUTと同様に、そこに含まれる以下のファイルを指定するフォルダにコピーしてください。
 
 |ファイル名|コピー先|
 |:--|:--|
